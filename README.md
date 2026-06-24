@@ -34,3 +34,13 @@ The implementation contains procedures for constructing expressions and types. H
 | `e =>_a w` | `(Judgement.Infer e a w)` |
 | `A * e =>_a w` | `(Judgement.App A e a w)` |
 | `id =>_a (a <: Int -> Int)` | `(Judgement.Infer id a (Judgement.Check a (Type.Arr Type.Int Type.Int)))` |
+
+
+## Worklists
+
+Worklists are represented as plain lists. The head of the list is the top of the worklist, while the tail is the rest.
+
+| Worklist | Representation |
+| :-: | :-: |
+| `\|- (\x -> x) 42 <= Int` | `[(Judgement.Check (Expr.App id (Expr.Int 42)) Type.Int)]` |
+| `+ : Int -> Int -> Int \|- + 4 2 <= Int` | `[(Judgement.Check addFourTwo Type.Int) (Judgement.Bind (Expr.Var "add") (...))]` |

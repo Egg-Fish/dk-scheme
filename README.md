@@ -1,4 +1,7 @@
 # Bidirectional Type Checker in Scheme
+
+![alt text](docs/cover.png)
+
 This project is an implementation of the algorithmic system described in Section 3 of "A Mechanical Formalization of Higher-Ranked Polymorphic Type Inference". 
 
 # Usage
